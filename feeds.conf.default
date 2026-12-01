@@ -2,4 +2,3 @@ src-git packages https://github.com/Nepal-Yin/packages.git;main
 src-git luci https://github.com/Nepal-Yin/luci.git;main
 src-git routing https://git.openwrt.org/feed/routing.git;openwrt-24.10
 src-git telephony https://git.openwrt.org/feed/telephony.git;openwrt-24.10
-src/gz isp-split https://raw.githubusercontent.com/jihebube/openwrt-isp-split/feed
