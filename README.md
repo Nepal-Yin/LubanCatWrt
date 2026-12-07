@@ -15,7 +15,7 @@ git clone -b v25.12 https://github.com/Nepal-Yin/LubanCatWrt.git
 
 screen -S A1
 
-cd openwrt/
+cd LubanCatWrt/
 
 ./scripts/feeds update -a
 ./scripts/feeds install -a
