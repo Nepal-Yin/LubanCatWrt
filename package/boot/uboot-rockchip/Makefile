@@ -242,6 +242,27 @@ define U-Boot/rock-3c-rk3566
     radxa_rock-3c
 endef
 
+define U-Boot/lubancat-1-rk3566
+  $(U-Boot/rk3566/Default)
+  NAME:=LubanCan-1
+  BUILD_DEVICES:= \
+    embedfire_lubancat-1
+endef
+
+define U-Boot/lubancat-1n-rk3566
+  $(U-Boot/rk3566/Default)
+  NAME:=LubanCan-1N
+  BUILD_DEVICES:= \
+    embedfire_lubancat-1n
+endef
+
+define U-Boot/lubancat-zero-n-rk3566
+  $(U-Boot/rk3566/Default)
+  NAME:=LubanCan-Zero-N
+  BUILD_DEVICES:= \
+    embedfire_lubancat-zero-n
+endef
+
 # RK3568 boards
 
 define U-Boot/rk3568/Default
@@ -505,6 +526,9 @@ UBOOT_TARGETS := \
   nanopi-r6s-rk3588s \
   rock5a-rk3588s \
   rock-5c-rk3588s \
+  lubancat-zero-n-rk3566 \
+  lubancat-1-rk3566 \
+  lubancat-1n-rk3566 \
   lubancat-2-rk3568 \
   lubancat-2n-rk3568 \
   lubancat-2io-rk3568
@@ -518,16 +542,6 @@ UBOOT_CUSTOMIZE_CONFIG := \
 UBOOT_MAKE_FLAGS += \
   BL31=$(STAGING_DIR_IMAGE)/$(ATF) \
   $(if $(TPL),ROCKCHIP_TPL=$(STAGING_DIR_IMAGE)/$(TPL))
-
-define Build/Configure
-	$(call Build/Configure/U-Boot)
-
-ifneq ($(filter %rk3576,$(BUILD_VARIANT)),)
-	$(TARGET_CC) -nostdlib -ffreestanding -Os -S -o $(PKG_BUILD_DIR)/rk3576-boost.S $(PKG_BUILD_DIR)/rk3576-boost.c
-	$(TARGET_CROSS)as -o $(PKG_BUILD_DIR)/rk3576-boost.o $(PKG_BUILD_DIR)/rk3576-boost.S
-	$(TARGET_CROSS)objcopy -O binary -j .text $(PKG_BUILD_DIR)/rk3576-boost.o $(PKG_BUILD_DIR)/rk3576-boost.bin
-endif
-endef
 
 define Build/InstallDev
 	$(INSTALL_DIR) $(STAGING_DIR_IMAGE)
