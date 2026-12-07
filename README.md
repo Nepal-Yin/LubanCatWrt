@@ -1,6 +1,6 @@
 ### 编译命令
 
-首先装好 Linux 系统，推荐 Debian 或 Ubuntu LTS 22/24
+首先装好 Linux 系统，推荐 Ubuntu 24.04 64 Bit
 编译的内核基于 linux-6.6.159
 
 ### 安装编译依赖
@@ -14,13 +14,13 @@ genisoimage git gperf haveged help2man intltool libc6-dev-i386 libelf-dev libfus
 libgmp3-dev libltdl-dev libmpc-dev libmpfr-dev libncurses5-dev libncursesw5-dev libpython3-dev\
 libreadline-dev libssl-dev libtool llvm lrzsz libnsl-dev ninja-build p7zip p7zip-full patch pkgconf\
 python3 python3-pyelftools python3-setuptools qemu-utils rsync scons squashfs-tools subversion\
-swig texinfo uglifyjs unzip vim wget xmlto xxd xz-utils zlib1g-dev screen
+swig texinfo uglifyjs unzip vim wget xmlto xxd xz-utils zlib1g-dev screen zstd
 ```
 
 ### 下载源代码，更新 feeds 并选择配置
 
 ```
-git clone https://github.com/Nepal-Yin/LubanCatWrt.git
+git clone -b v24.10 https://github.com/Nepal-Yin/LubanCatWrt.git
 cd LubanCatWrt
 ./scripts/feeds update -a
 ./scripts/feeds install -a
@@ -38,7 +38,8 @@ make V=s -j1
 如果使用的root用户进行编译：
 
 ```
-make V=s -j1 FORCE_UNSAFE_CONFIGURE=1
+make V=s -j1 FORCE_UNSAFE_CONFIGURE=1 RUST_BACKTRACE=1 //单线程编译
+make V=s -j$(nproc) FORCE_UNSAFE_CONFIGURE=1 RUST_BACKTRACE=1  //N线程编译
 ```
 
 ### 二次编译：
