@@ -19,4 +19,3 @@ index a09f5200f..a8172a00d 100644
 +dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3566-lubancat-zero-n.dtb
 +dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3568-lubancat-2n.dtb
 +dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3568-lubancat-2io.dtb
--- 
