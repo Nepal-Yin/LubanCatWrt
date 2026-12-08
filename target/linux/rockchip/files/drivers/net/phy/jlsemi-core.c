@@ -1231,7 +1231,7 @@ int jl2xxx_downshift_dynamic_op_set(struct phy_device *phydev, u8 cnt)
 	return 0;
 }
 
-int jl2xxx_downshift_static_op_set(struct phy_device *phydev)
+static int jl2xxx_downshift_static_op_set(struct phy_device *phydev)
 {
 	struct jl2xxx_priv *priv = phydev->priv;
 	int err;
@@ -1244,7 +1244,7 @@ int jl2xxx_downshift_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl2xxx_rgmii_static_op_set(struct phy_device *phydev)
+static int jl2xxx_rgmii_static_op_set(struct phy_device *phydev)
 {
 	struct jl2xxx_priv *priv = phydev->priv;
 	int err;
@@ -1285,7 +1285,7 @@ int jl2xxx_rgmii_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl2xxx_clk_static_op_set(struct phy_device *phydev)
+static int jl2xxx_clk_static_op_set(struct phy_device *phydev)
 {
 	struct jl2xxx_priv *priv = phydev->priv;
 	int err;
@@ -1323,7 +1323,7 @@ int jl2xxx_clk_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl2xxx_slew_rate_static_op_set(struct phy_device *phydev)
+static int jl2xxx_slew_rate_static_op_set(struct phy_device *phydev)
 {
 	int err;
 
@@ -1337,7 +1337,7 @@ int jl2xxx_slew_rate_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl2xxx_rxc_out_static_op_set(struct phy_device *phydev)
+static int jl2xxx_rxc_out_static_op_set(struct phy_device *phydev)
 {
 	int err;
 
@@ -1353,7 +1353,7 @@ int jl2xxx_rxc_out_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl2xxx_work_mode_static_op_set(struct phy_device *phydev)
+static int jl2xxx_work_mode_static_op_set(struct phy_device *phydev)
 {
 	struct jl2xxx_priv *priv = phydev->priv;
 	int err;
@@ -1518,7 +1518,7 @@ static int jl2xxx_lpbk_force_speed(struct phy_device *phydev)
 	return 0;
 }
 
-int jl2xxx_lpbk_static_op_set(struct phy_device *phydev)
+static int jl2xxx_lpbk_static_op_set(struct phy_device *phydev)
 {
 	struct jl2xxx_priv *priv = phydev->priv;
 	int err;
@@ -1601,7 +1601,7 @@ int jl2xxx_lpbk_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl1xxx_mdi_static_op_set(struct phy_device *phydev)
+static int jl1xxx_mdi_static_op_set(struct phy_device *phydev)
 {
 	struct jl1xxx_priv *priv = phydev->priv;
 	int err;
@@ -1626,7 +1626,7 @@ int jl1xxx_mdi_static_op_set(struct phy_device *phydev)
 	return 0;
 }
 
-int jl1xxx_rmii_static_op_set(struct phy_device *phydev)
+static int jl1xxx_rmii_static_op_set(struct phy_device *phydev)
 {
 	struct jl1xxx_priv *priv = phydev->priv;
 	int err;
@@ -2021,7 +2021,7 @@ static u32 init_data2[] = {
 	0x17b7e1, 0x180000, 0x1f00a0, 0x1903f3, 0x1903fb, 0x1f0000,
 };
 
-int jl2xxx_patch_static_op_set(struct phy_device *phydev)
+static int jl2xxx_patch_static_op_set(struct phy_device *phydev)
 {
 	int err;
 
