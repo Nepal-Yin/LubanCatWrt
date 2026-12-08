@@ -11,7 +11,7 @@ diff --git a/arch/arm64/boot/dts/rockchip/Makefile b/arch/arm64/boot/dts/rockchi
 index a09f5200f..a8172a00d 100644
 --- a/arch/arm64/boot/dts/rockchip/Makefile
 +++ b/arch/arm64/boot/dts/rockchip/Makefile
-@@ -207,3 +207,5 @@ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-orangepi-5b.dtb
+@@ -210,3 +210,5 @@ dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-orangepi-5b.dtb
  dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-roc-pc.dtb
  dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-rock-5a.dtb
  dtb-$(CONFIG_ARCH_ROCKCHIP) += rk3588s-rock-5c.dtb
