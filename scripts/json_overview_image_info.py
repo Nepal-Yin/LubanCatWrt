@@ -6,9 +6,9 @@ from subprocess import run, PIPE
 from sys import argv
 import json
 
-if len(argv) != 2:
-    print("JSON info files script requires output file as argument")
-    exit(1)
+#if len(argv) != 2:
+#    print("JSON info files script requires output file as argument")
+#    exit(1)
 
 output_path = Path(argv[1])
 
