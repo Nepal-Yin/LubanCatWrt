@@ -6,9 +6,9 @@ from sys import argv
 import hashlib
 import json
 
-if len(argv) != 2:
-    print("ERROR: JSON info script requires output arg")
-    exit(1)
+#if len(argv) != 2:
+#    print("ERROR: JSON info script requires output arg")
+#    exit(1)
 
 json_path = Path(argv[1])
 file_path = Path(getenv("FILE_DIR")) / getenv("FILE_NAME")
